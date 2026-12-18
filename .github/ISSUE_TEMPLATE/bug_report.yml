@@ -1,0 +1,44 @@
+name: Bug report
+description: Wrong move, illegal move, crash or protocol problem.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `chessaipro --version`.
+      placeholder: ChessAIPro 0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: position
+    attributes:
+      label: Position
+      description: The FEN, or the full UCI `position` command your GUI sent.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Command or GUI
+      description: The exact command (for example `chessaipro analyse --fen ... --depth 6`) or the GUI and its settings.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Paste the output. For UCI problems include the lines around `bestmove`.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Windows 11, Python 3.13.5
