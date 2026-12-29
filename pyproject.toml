@@ -47,7 +47,7 @@ chessaipro = ["py.typed"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
-addopts = "-ra --strict-markers"
+addopts = "-ra --strict-markers -m 'not slow'"
 markers = ["slow: deeper perft runs (run with -m slow)"]
 
 [tool.ruff]
